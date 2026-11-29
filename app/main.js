@@ -17,6 +17,8 @@ import * as cust from './custodial.js';
 import * as fx from './explorer.js';
 import { machine, vmWanted, vmReady } from './vm.js';
 import { sharedMachine, MPROTO, stashed } from './vmhost.js';
+import { attachVmBridge } from './vmbridge.js';
+attachVmBridge(() => vmInst);
 import { coordinator, published } from './coord.js';
 import * as termx from './term.js';
 import * as H from './handles.js';
